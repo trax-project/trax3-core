@@ -34,6 +34,7 @@ return [
             ['key' => ['store' => 1]],
             ['key' => ['client' => 1]],
             ['key' => ['stored' => 1]],
+            ['key' => ['store' => 1, 'pseudonymized' => 1, 'stored' => 1]],
         ],
     ],
 
